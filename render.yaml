@@ -1,0 +1,45 @@
+services:
+  - type: worker
+    name: easyms-keepin-edelweiss-sync
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    autoDeploy: false
+    envVars:
+      - key: EASYMS_EMAIL
+        sync: false
+      - key: EASYMS_PASSWORD
+        sync: false
+      - key: EASYMS_BASE_URL
+        value: https://my.easyms.co
+      - key: EASYMS_ORGANIZATION_ID
+        value: "698"
+      - key: HOTEL_NAME
+        value: Готель Едельвейс
+      - key: KEEPIN_API_KEY
+        sync: false
+      - key: KEEPIN_BASE_URL
+        value: https://api.keepincrm.com/v1
+      - key: KEEPIN_FUNNEL_ID
+        value: "1"
+      - key: KEEPIN_STAGE_BOOKING_ID
+        value: "2"
+      - key: KEEPIN_STAGE_GUARANTEED_ID
+        value: "3"
+      - key: KEEPIN_STAGE_CHECKEDIN_ID
+        value: "4"
+      - key: KEEPIN_STAGE_CHECKEDOUT_ID
+        value: "5"
+      - key: KEEPIN_PURSE_ID
+        sync: false
+      - key: POLL_INTERVAL_MINUTES
+        value: "5"
+      - key: LOOKBACK_DAYS
+        value: "7"
+      - key: LOOKFORWARD_DAYS
+        value: "365"
+      - key: STATE_FILE_PATH
+        value: ./data/state.json
+      - key: SKIP_CANCELLED
+        value: "true"

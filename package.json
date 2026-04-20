@@ -1,0 +1,15 @@
+{
+  "name": "easyms-keepin-render-sync",
+  "version": "2.1.0",
+  "description": "EasyMS -> Keepin CRM sync for Hotel Edelweiss",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  }
+}
